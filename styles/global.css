@@ -1,3 +1,9 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 :root {
     --snitap-sun: #FFCD1E;
     --snitap-sky-mid: #06B6D4;
@@ -10,7 +16,7 @@
     --highlights: #000000;
     --background: #FAFAFA;
 
-    --ff-base: "Monserrat", sans-serif;
+    --ff-base: "Montserrat", sans-serif;
 
     --text-sm: 0.875rem;
     --text-base: 1rem;
